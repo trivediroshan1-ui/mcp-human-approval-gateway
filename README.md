@@ -15,6 +15,8 @@ This gateway sits between an agent and its tools. Low-risk calls go through. Ris
 [Free book, 138 pages](https://roshantrivedi.co.in/book/?utm_source=github&utm_medium=readme) ·
 [Run it locally](#run-locally)
 
+**More labs by the same author:** [privileged access, 60 guesses](https://roshantrivedi.co.in/pam-lab/?utm_source=github&utm_medium=readme) · [sign-in, MFA and AI agents, 130 cases](https://roshantrivedi.co.in/ca-mfa-lab/?utm_source=github&utm_medium=readme) · [machine identity, 67 cases](https://roshantrivedi.co.in/nhi-lab/?utm_source=github&utm_medium=readme) · [AI governance, 164 cases](https://github.com/trivediroshan1-ui/ai-governance-lab)
+
 ```mermaid
 flowchart LR
   A[AI agent<br>tool call] --> B{Registered<br>tool?}
