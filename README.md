@@ -7,6 +7,8 @@
   <img alt="MCP Human Approval Gateway. A tool call from an AI agent passes the policy check, waits for a named person to approve that exact request, gets a permit that can be used once and expires, and every decision goes into a hash-chained audit log." src="docs/img/banner-light.svg" width="100%">
 </picture>
 
+<a href="docs/models/approval.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/models/approval-still.webp"><img align="right" src="docs/models/approval.webp" width="160" alt="A person sitting on top of a crossing, turning. It stands for a person who says yes before an AI agent goes on."></picture></a>
+
 **When an AI agent wants to do something risky, who says yes, and can you prove it later?**
 This gateway sits between an agent and its tools. Low-risk calls go through. Risky ones wait for a named person, the approval is tied to that one exact request, it expires, it can be used once, and every decision lands in a hash-chained log.
 
